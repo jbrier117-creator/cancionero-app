@@ -1,0 +1,9 @@
+{
+  "name": "Cancionero App",
+  "short_name": "Cancionero",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#1f2937",
+  "description": "App PWA para gestionar canciones y setlists."
+}

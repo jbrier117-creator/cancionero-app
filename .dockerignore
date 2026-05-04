@@ -1,0 +1,13 @@
+.git
+.gitignore
+README.md
+docker-compose.*.yml
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+backend/data/*
+.vscode/
+.idea/
+.DS_Store
+*.log

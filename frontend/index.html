@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1f2937" />
+  <title>Cancionero App</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Cancionero App</h1>
+    <p>Gestión de canciones, categorías y setlists en un PWA self-hosted.</p>
+  </header>
+
+  <main class="app-shell">
+    <section class="hero">
+      <button id="installButton" class="action-button">Instalar App</button>
+    </section>
+
+    <section class="panel" id="songPanel">
+      <h2>Canciones</h2>
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Buscar canción..." />
+      </div>
+      <ul id="songList" class="list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Offline disponible con PWA y cache local.</span>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
